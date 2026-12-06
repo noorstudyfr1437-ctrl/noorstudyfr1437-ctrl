@@ -1,63 +1,91 @@
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · noorstudyfr1437-ctrl</sub></p>
+<h1>Noor ul ain Anjum</h1>
+<h2>Product-minded developer</h2>
+<p>Engineering Student | Aerospace &amp; Mechatronics | Robotics, AI &amp; Autonomous Systems | Python &amp; C#</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in France</sub></p>
+<p><a href="https://github.com/noorstudyfr1437-ctrl">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/noor-ul-ain-anjum-640967393?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/344013304?u=c71bc6a6379be54770288bba14bbf3abbd4f5fa4&amp;v=4" width="180" alt="Noor ul ain Anjum GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Product-minded developer</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>0 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>1 contributions · 1 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Engineering Student | Aerospace &amp; Mechatronics | Robotics, AI &amp; Autonomous Systems | Python &amp; C#</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=noorstudyfr1437-ctrl"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=noorstudyfr1437-ctrl&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F344013304%3Fu%3Dc71bc6a6379be54770288bba14bbf3abbd4f5fa4%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=noorstudyfr1437-ctrl&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F344013304%3Fu%3Dc71bc6a6379be54770288bba14bbf3abbd4f5fa4%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Noor ul ain Anjum GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+<p>Public projects are still being indexed. Pin a few repositories to turn this section into a concise proof portfolio.</p>
+
+<h2>Technical toolkit</h2>
+
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0f172a,100:1e3a8a&amp;height=180&amp;section=header&amp;text=Noor%20ul%20Ain%20Anjum&amp;fontSize=38&amp;fontColor=f8fafc&amp;fontAlignY=42&amp;desc=Engineering%20Student%20%7C%20C%23%20%26%20Python&amp;descSize=16&amp;descAlignY=68"
-    width="100%"
-    alt="Noor ul Ain Anjum — Engineering Student, C# and Python"
-  >
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/noor-ul-ain-anjum-640967393/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/noorstudyfr1437-ctrl?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-My_Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories">
-  </a>
-</p>
-
----
-
-## About
-
-I'm an engineering student interested in software, practical technology, and solving problems. I'm building my programming skills through study and hands-on projects.
-
-| Focus | Currently |
-|:--|:--|
-| Languages | C# and Python |
-| C# | Intermediate |
-| Python | Beginner |
-| Interests | Engineering, software, problem-solving |
-
-## Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-Intermediate-239120?style=for-the-badge&amp;logo=csharp&amp;logoColor=white" alt="C# — Intermediate">
-  <img src="https://img.shields.io/badge/Python-Beginner-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python — Beginner">
-</p>
-
-## GitHub Overview
-
-<p align="center">
+    src="https://img.shields.io/badge/C%23-Intermediate-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"
+    alt="C# — Intermediate"
+  />
   <img
-    src="https://github-readme-stats.vercel.app/api?username=noorstudyfr1437-ctrl&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark"
-    height="165"
-    alt="GitHub statistics"
-  >
-  <img
-    src="https://streak-stats.demolab.com?user=noorstudyfr1437-ctrl&amp;theme=dark&amp;hide_border=true"
-    height="165"
-    alt="GitHub contribution streak"
-  >
+    src="https://img.shields.io/badge/Python-Beginner-3776AB?style=for-the-badge&logo=python&logoColor=white"
+    alt="Python — Beginner"
+  />
 </p>
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=noorstudyfr1437-ctrl&amp;theme=github-compact&amp;hide_border=true"
-    width="100%"
-    alt="GitHub contribution activity graph"
-  >
-</p>
+<table width="100%">
+<tr>
+<td width="100%" align="center"><sub>Language data will appear as public repositories are indexed.</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <sub>Learning, building, and improving one project at a time.</sub>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=noorstudyfr1437-ctrl&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F344013304%3Fu%3Dc71bc6a6379be54770288bba14bbf3abbd4f5fa4%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=noorstudyfr1437-ctrl&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F344013304%3Fu%3Dc71bc6a6379be54770288bba14bbf3abbd4f5fa4%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Noor ul ain Anjum contribution activity" />
+</picture>
 </p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/noorstudyfr1437-ctrl">GitHub</a><br /><a href="https://www.linkedin.com/in/noor-ul-ain-anjum-640967393?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Noor ul ain Anjum · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=noorstudyfr1437-ctrl">GitSkins</a></sub></p>
