@@ -6,7 +6,7 @@
 <p><sub>RECRUITER SIGNAL BRIEF · noorstudyfr1437-ctrl</sub></p>
 <h1>Noor ul ain Anjum</h1>
 <h2>Product-minded developer</h2>
-<p>Engineering Student | Aerospace &amp; Mechatronics | Robotics, AI &amp; Autonomous Systems | Python &amp; C++</p>
+<p>Engineering Student | Aerospace &amp; Mechatronics | Robotics, AI &amp; Autonomous Systems | Python &amp; C#</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in France</sub></p>
 <p><a href="https://github.com/noorstudyfr1437-ctrl">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/noor-ul-ain-anjum-640967393?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android">Website</a></p>
