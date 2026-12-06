@@ -28,7 +28,7 @@
 </tr>
 </table>
 
-<p><sub>Engineering Student | Aerospace &amp; Mechatronics | Robotics, AI &amp; Autonomous Systems | Python &amp; C++</sub></p>
+<p><sub>Engineering Student | Aerospace &amp; Mechatronics | Robotics, AI &amp; Autonomous Systems | Python &amp; C#</sub></p>
 
 <h2>Proof at a glance</h2>
 
@@ -54,10 +54,14 @@
 <h2>Technical toolkit</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=noorstudyfr1437-ctrl&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F344013304%3Fu%3Dc71bc6a6379be54770288bba14bbf3abbd4f5fa4%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=noorstudyfr1437-ctrl&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F344013304%3Fu%3Dc71bc6a6379be54770288bba14bbf3abbd4f5fa4%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Noor ul ain Anjum technology stack" />
-</picture>
+  <img
+    src="https://img.shields.io/badge/C%23-Intermediate-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"
+    alt="C# — Intermediate"
+  />
+  <img
+    src="https://img.shields.io/badge/Python-Beginner-3776AB?style=for-the-badge&logo=python&logoColor=white"
+    alt="Python — Beginner"
+  />
 </p>
 
 <table width="100%">
